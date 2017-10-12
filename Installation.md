@@ -12,5 +12,7 @@
 
 You are done! You can now login in your application using
 the following credentials:
+
 u: admin@gmail.com
+
 p: 12345678
