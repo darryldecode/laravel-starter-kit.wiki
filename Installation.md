@@ -9,6 +9,9 @@
 - `composer install`
 - `php artisan key:generate`
 - `php artisan db:seed`
+- `npm install`
+
+Then for developent you can run `npm run dev or watch or prod`
 
 You are done! You can now login in your application using
 the following credentials:
