@@ -4,7 +4,7 @@
 
 # Installation
 
-- Clone repository `git clone https://github.com/darryldecode/wask.git`
+- Clone repository `git clone https://github.com/darryldecode/laravel-starter-kit.git`
 - `cp .env.example .env` Then open .env file and put necessary credentials
 - `composer install`
 - `php artisan key:generate`
