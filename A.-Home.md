@@ -29,7 +29,7 @@ Currently in heavy/active development.
 
 ## Security Vulnerabilities
 
-If you discover a security vulnerability within WASK, please send an e-mail to engrdarrylfernandez@gmail.com. All security vulnerabilities will be promptly addressed.
+If you discover a security vulnerability within the app, please send an e-mail to engrdarrylfernandez@gmail.com. All security vulnerabilities will be promptly addressed.
 
 ## License
 
