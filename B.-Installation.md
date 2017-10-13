@@ -10,6 +10,7 @@
 - `php artisan key:generate`
 - `php artisan migrate`
 - `php artisan db:seed`
+- `php artisan storage:link`
 - `npm install`
 
 Then for developent you can run `npm run dev or watch or prod`
